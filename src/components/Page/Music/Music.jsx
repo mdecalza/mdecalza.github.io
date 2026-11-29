@@ -7,6 +7,7 @@ import MusicRelease from '/src/components/Page/Music/MusicRelease';
 import IconButton from '/src/components/IconButton/IconButton';
 import Scroller from '/src/components/Scroller/Scroller';
 import Socials from '/src/components/Socials/Socials';
+import TileDisplay from '/src/components/TileDisplay/TileDisplay';
 
 /* assets */
 /* album covers */
@@ -29,7 +30,8 @@ import sketchinCover from '/src/assets/music/8.png';
 import loveOfSoundCover from '/src/assets/music/9.png';
 import soColdCover from '/src/assets/music/socold.jpg';
 import headspaceCover from '/src/assets/music/10.jpg';
-import meteorShowerCover from '/src/assets/music/meteorshower.png'
+import meteorShowerCover from '/src/assets/music/meteorshower.png';
+import laminarFlowCover from '/src/assets/art/laminar-flow.png';
 
 /* link icons */
 import appleMusicIcon from '/src/assets/socials/apple-music-icon.svg';
@@ -60,32 +62,11 @@ export default function Music() {
             description: 'Trippy, bombastic music with mature production, representing a new era of Sontomorio. Coming November 28, 2026.',
             genre: 'ambient, psychedelic, electronic',
             coverImageSrc: headspaceCover,
-        }),
-    ];
-
-    const latest = [
-        createElement(MusicRelease, {
-            title: 'Star Storm (Meteor Shower)',
-            type: 'Single',
-            releaseDate: 'August 8, 2026',
-            description: 'I know you\'re still out there, lost in the stars...',
-            genre: 'psychedelic, ambient, electronic',
-            coverImageSrc: meteorShowerCover,
             links: [
                 createElement(IconButton, {
-                    href: 'https://music.apple.com/us/song/star-storm/6799835321',
-                    iconSrc: appleMusicIcon,
-                    text: 'Apple Music',
-                }),
-                createElement(IconButton, {
-                    href: 'https://youtu.be/dSD9diBpB_M',
+                    href: 'https://youtu.be/6HRcChoCP2U',
                     iconSrc: youTubeIcon,
                     text: 'YouTube',
-                }),
-                createElement(IconButton, {
-                    href: 'https://drive.google.com/file/d/1LfG1TloLP0ZVko4_1QnCwYmhMoscxr9d/view?usp=drive_link',
-                    iconSrc: driveIcon,
-                    text: 'Google Drive',
                 }),
             ],
         }),
@@ -138,7 +119,7 @@ export default function Music() {
                 createElement(IconButton, {
                     href: 'https://music.youtube.com/playlist?list=OLAK5uy_maqEULkRZT6NepowCIXMWmSp6AUOqKt8U',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube',
+                    text: 'YouTube Music',
                 }),
                 createElement(IconButton, {
                     href: 'https://drive.google.com/drive/folders/1juW1kSDGDC0Z0_Hvfo9DAv08kk_17sn7?usp=drive_link',
@@ -317,6 +298,46 @@ export default function Music() {
 
     const MinorReleases = [
         createElement(MusicRelease, {
+            title: 'Laminar Flow',
+            type: 'Single',
+            releaseDate: 'November 26, 2026',
+            description: 'A rockin\' jam with a cool breakdown.',
+            genre: 'rock, psychedelic, alternative',
+            coverImageSrc: laminarFlowCover,
+            links: [
+                createElement(IconButton, {
+                    href: 'https://music.youtube.com/playlist?list=OLAK5uy_mkY9KSxiKCFbj_WKl2qHg8Rn-R7zIhwas',
+                    iconSrc: youTubeIcon,
+                    text: 'YouTube Music',
+                }),
+            ],
+        }),
+        createElement(MusicRelease, {
+            title: 'Star Storm (Meteor Shower)',
+            type: 'Single',
+            releaseDate: 'August 8, 2026',
+            description: 'I know you\'re still out there, lost in the stars...',
+            genre: 'psychedelic, ambient, electronic',
+            coverImageSrc: meteorShowerCover,
+            links: [
+                createElement(IconButton, {
+                    href: 'https://music.apple.com/us/song/star-storm/6799835321',
+                    iconSrc: appleMusicIcon,
+                    text: 'Apple Music',
+                }),
+                createElement(IconButton, {
+                    href: 'https://music.youtube.com/playlist?list=OLAK5uy_lArn-2kq7PyK4cz6VE4UaRBOr1JDoiMR0',
+                    iconSrc: youTubeIcon,
+                    text: 'YouTube Music',
+                }),
+                createElement(IconButton, {
+                    href: 'https://drive.google.com/file/d/1LfG1TloLP0ZVko4_1QnCwYmhMoscxr9d/view?usp=drive_link',
+                    iconSrc: driveIcon,
+                    text: 'Google Drive',
+                }),
+            ],
+        }),
+        createElement(MusicRelease, {
             title: 'So Cold',
             type: 'Single',
             releaseDate: 'May 21, 2026',
@@ -332,7 +353,7 @@ export default function Music() {
                 createElement(IconButton, {
                     href: 'https://music.youtube.com/watch?v=tKV7e-FxYnM',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube',
+                    text: 'YouTube Music',
                 }),
                 createElement(IconButton, {
                     href: 'https://drive.google.com/file/d/1fQRbZazTMpcuvNa6z_GPaNRC7dUf6nT4/view?usp=drive_link',
@@ -382,7 +403,7 @@ export default function Music() {
                 createElement(IconButton, {
                     href: 'https://music.youtube.com/playlist?list=OLAK5uy_mYkJeB0jAG7X5aj8ZW1hzaAZ33gDKPNVc',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube',
+                    text: 'YouTube Music',
                 }),
                 createElement(IconButton, {
                     href: 'https://on.soundcloud.com/p4gcZbGBaHSd4lDxKV',
@@ -448,7 +469,7 @@ export default function Music() {
                 createElement(IconButton, {
                     href: 'https://music.youtube.com/playlist?list=OLAK5uy_nHoFzba7KlS4EIAY4wU9SoJd1X154npe4',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube'
+                    text: 'YouTube Music'
                 }),
             ],
         }),
@@ -504,7 +525,7 @@ export default function Music() {
                 createElement(IconButton, {
                     href: 'https://music.youtube.com/playlist?list=OLAK5uy_mrhP03IKnfQcirSfLvmBJHy0ZzczKX2lU',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube'
+                    text: 'YouTube Music'
                 }),
                 createElement(IconButton, {
                     href: 'https://on.soundcloud.com/E6foveubsrCAb5zkHX',
@@ -539,17 +560,10 @@ export default function Music() {
             <Socials
             socialsList={ socialsList } />
         </div>
-        <div
-        className='d-flex flex-row mt-1'>
-            <Scroller
-            title='Coming Soon'
-            elements={ comingSoon }
-            scrollerID={ 0 } />
-            <Scroller
-            title='Latest Release'
-            elements={ latest }
-            scrollerID={ 1 } />
-        </div>
+        <TileDisplay
+        title='Coming Soon'
+        elements={ comingSoon }
+        scrollerID={ 0 } />
         <Scroller
         title='Major Releases'
         elements={ MajorReleases }
