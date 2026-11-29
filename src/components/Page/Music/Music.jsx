@@ -306,9 +306,19 @@ export default function Music() {
             coverImageSrc: laminarFlowCover,
             links: [
                 createElement(IconButton, {
+                    href: 'https://music.apple.com/us/song/laminar-flow/6839848632',
+                    iconSrc: appleMusicIcon,
+                    text: 'Apple Music',
+                }),
+                createElement(IconButton, {
                     href: 'https://music.youtube.com/playlist?list=OLAK5uy_mkY9KSxiKCFbj_WKl2qHg8Rn-R7zIhwas',
                     iconSrc: youTubeIcon,
                     text: 'YouTube Music',
+                }),
+                createElement(IconButton, {
+                    href: 'https://drive.google.com/file/d/1FExI4RMsbpGAtMcGKgRBGShiBUX2Jh9W/view?usp=drive_link',
+                    iconSrc: driveIcon,
+                    text: 'Google Drive',
                 }),
             ],
         }),
