@@ -59,14 +59,25 @@ export default function Music() {
         createElement(MusicRelease, {
             title: 'Headspace',
             type: 'Album',
-            description: 'Trippy, bombastic music with mature production, representing a new era of Sontomorio. Coming November 28, 2026.',
+            releaseDate: 'November 28, 2026',
+            description: 'Trippy, bombastic music with mature production, representing a new era of Sontomorio.',
             genre: 'ambient, psychedelic, electronic',
             coverImageSrc: headspaceCover,
             links: [
                 createElement(IconButton, {
+                    href: 'https://sontomorio.bandcamp.com/album/headspace',
+                    iconSrc: bandcampIcon,
+                    text: 'Bandcamp',
+                }),
+                createElement(IconButton, {
                     href: 'https://youtu.be/6HRcChoCP2U',
                     iconSrc: youTubeIcon,
                     text: 'YouTube',
+                }),
+                createElement(IconButton, {
+                    href: 'https://drive.google.com/drive/folders/12vSd71diMGNA6ij48X8bR2MnPD15C4Bi?usp=drive_link',
+                    iconSrc: driveIcon,
+                    text: 'Google Drive',
                 }),
             ],
         }),
@@ -306,6 +317,11 @@ export default function Music() {
             coverImageSrc: laminarFlowCover,
             links: [
                 createElement(IconButton, {
+                    href: 'https://sontomorio.bandcamp.com/track/laminar-flow',
+                    iconSrc: bandcampIcon,
+                    text: 'Bandcamp',
+                }),
+                createElement(IconButton, {
                     href: 'https://music.apple.com/us/song/laminar-flow/6839848632',
                     iconSrc: appleMusicIcon,
                     text: 'Apple Music',
@@ -331,6 +347,11 @@ export default function Music() {
             coverImageSrc: meteorShowerCover,
             links: [
                 createElement(IconButton, {
+                    href: 'https://sontomorio.bandcamp.com/track/star-storm-single-version',
+                    iconSrc: bandcampIcon,
+                    text: 'Bandcamp',
+                }),
+                createElement(IconButton, {
                     href: 'https://music.apple.com/us/song/star-storm/6799835321',
                     iconSrc: appleMusicIcon,
                     text: 'Apple Music',
@@ -348,13 +369,18 @@ export default function Music() {
             ],
         }),
         createElement(MusicRelease, {
-            title: 'So Cold',
+            title: 'So Cold (I Want My Heart Back)',
             type: 'Single',
             releaseDate: 'May 21, 2026',
             description: 'For when you feel like you\'re just one wave short of a shipwreck...',
             genre: 'psychedelic, electronic, hip-hop',
             coverImageSrc: soColdCover,
             links: [
+                createElement(IconButton, {
+                    href: 'https://sontomorio.bandcamp.com/track/so-cold-single-version',
+                    iconSrc: bandcampIcon,
+                    text: 'Bandcamp',
+                }),
                 createElement(IconButton, {
                     href: 'https://music.apple.com/us/song/so-cold/6777270504',
                     iconSrc: appleMusicIcon,
@@ -527,6 +553,11 @@ export default function Music() {
             genre: 'R&B, lofi, alternative',
             coverImageSrc: strangestWaysCover,
             links: [
+                createElement(IconButton, {
+                    href: 'https://sontomorio.bandcamp.com/track/strangest-ways-feat-jay-ashr-3',
+                    iconSrc: bandcampIcon,
+                    text: 'Bandcamp',
+                }),
                 createElement(IconButton, {
                     href: 'https://music.apple.com/us/album/strangest-ways-feat-jay-ashr-single/1460746146',
                     iconSrc: appleMusicIcon,
