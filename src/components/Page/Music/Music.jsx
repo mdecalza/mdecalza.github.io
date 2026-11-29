@@ -55,7 +55,7 @@ export default function Music() {
         'twitter',
     ];
 
-    const comingSoon = [
+    const latestRelease = [
         createElement(MusicRelease, {
             title: 'Headspace',
             type: 'Album',
@@ -561,8 +561,8 @@ export default function Music() {
             socialsList={ socialsList } />
         </div>
         <TileDisplay
-        title='Coming Soon'
-        elements={ comingSoon }
+        title='Latest Release'
+        elements={ latestRelease }
         scrollerID={ 0 } />
         <Scroller
         title='Major Releases'
