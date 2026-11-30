@@ -15,17 +15,11 @@ ScrollerButtons.propTypes = {
 };
 
 export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
-    const [ scrollIndex, setScrollIndex ] = useState(0);
-
-    const scrollerButtonClasses = 'ScrollerButton d-flex flex-column justify-content-center btn border-0 rounded-0 py-5';
-    const scrollerButtonIconStyle = { filter: 'invert(1)', width: '33%', pointerEvents: 'none' };
-    const scrollerButtonChildClasses = 'mx-auto fs-2';
-    const gradientColor = 'rgba(29, 31, 36, 0.35)';
-
     function clamp(number, min, max) {
         return Math.min(Math.max(number, min), max);
     }
 
+    const [ scrollIndex, setScrollIndex ] = useState(0);
     const updateScrollIndex = useCallback(() => {
         let col = 0;
         for (let cumulativeWidthOfScrollerChildren = 0.0; col < numCols; ++col) {
@@ -99,29 +93,38 @@ export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
         scroll('right');
     }
 
+    const scrollerButtonClasses = 'ScrollerButton d-flex flex-column justify-content-center btn border-0 rounded-0 py-5';
+    const scrollerButtonIconStyle = { filter: 'invert(1)', width: '33%', pointerEvents: 'none' };
+    const scrollerButtonChildClasses = 'mx-auto fs-2';
+    const gradientColor = 'rgba(29, 31, 36, 0.35)';
+
     return (
         <div
-        className='ScrollerButtonContainer fadeInDelayed d-flex w-100 h-100 position-absolute align-items-center justify-content-between'>
-            <button
-            type='button'
-            className={ `${ scrollerButtonClasses } rounded-end-pill` }
-            style={{ backgroundImage: `linear-gradient(to left, rgba(0, 0, 0, 0), ${ gradientColor }` }}
-            onPointerUp={ scrollLeft }>
-                <div
-                className={ scrollerButtonChildClasses }>
-                    <img src={ leftArrowIcon } alt={ '◄' } style={ scrollerButtonIconStyle } />
-                </div>
-            </button>
-            <button
-            type='button'
-            className={ `${ scrollerButtonClasses } rounded-start-pill` }
-            style={{ backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0), ${ gradientColor }` }}
-            onPointerUp={ scrollRight }>
-                <div
-                className={ scrollerButtonChildClasses }>
-                    <img src={ rightArrowIcon } alt={ '►' } style={ scrollerButtonIconStyle } />
-                </div>
-            </button>
+        className='ScrollerButtonContainer fadeInDelayed d-flex w-100 h-100 position-absolute align-items-center'>
+            {
+                scrollIndex <= 0 ? <></> : <button
+                    type='button'
+                    className={ `${ scrollerButtonClasses } rounded-end-pill` }
+                    style={{ backgroundImage: `linear-gradient(to left, rgba(0, 0, 0, 0), ${ gradientColor }` }}
+                    onPointerUp={ scrollLeft }>
+                        <div
+                        className={ scrollerButtonChildClasses }>
+                            <img src={ leftArrowIcon } alt={ '◄' } style={ scrollerButtonIconStyle } />
+                        </div>
+                    </button>
+            }
+            {
+                scrollIndex >= (numCols - 1) ? <></> : <button
+                    type='button'
+                    className={ `${ scrollerButtonClasses } position-absolute end-0 rounded-start-pill` }
+                    style={{ backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0), ${ gradientColor }` }}
+                    onPointerUp={ scrollRight }>
+                        <div
+                        className={ scrollerButtonChildClasses }>
+                            <img src={ rightArrowIcon } alt={ '►' } style={ scrollerButtonIconStyle } />
+                        </div>
+                    </button>
+            }
         </div>
     );
 }
