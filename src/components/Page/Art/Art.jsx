@@ -137,16 +137,16 @@ export default function Art() {
             elements={ illustrations }
             scrollerID={ 1 } />
             <Scroller
+            title='Sketches'
+            elements={ sketches }
+            scrollerID={ 2 } />
+            <Scroller
             title='Album Art'
             elements={ albumArt }
-            scrollerID={ 2 } />
+            scrollerID={ 3 } />
             <Scroller
             title='Logos & Graphics'
             elements={ graphicDesign }
-            scrollerID={ 3 } />
-            <Scroller
-            title='Sketches'
-            elements={ sketches }
             scrollerID={ 4 } />
             <Socials
             socialsList={ socialsList } />
