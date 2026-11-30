@@ -26,7 +26,7 @@ export default function CensorBlur({ contentWarningList = [] }) {
         className={`CensorBlur ${on ? 'd-flex' : 'd-none'} flex-column flex-wrap justify-content-center align-items-center overflow-hidden`}>
             <div
             className='w-75'
-            style={{ fontSize: '0.85em' }}>
+            style={{ fontSize: '1.85vw' }}>
                 <b>CONTENT WARNING</b><br />
                 This content contains depections of:<br />
                 <b>{warnings}</b>
@@ -35,7 +35,7 @@ export default function CensorBlur({ contentWarningList = [] }) {
                     <button
                     onClick={() => { setOn(false) }}
                     className='growOnHover btn btn-light opacity-75 p-1'
-                    style={{ fontSize: '0.85em' }}>
+                    style={{ fontSize: '1.85vw' }}>
                         &ldquo;I am 18+ years of age, and I am okay with seeing this content.&rdquo;
                     </button>
                 </div>

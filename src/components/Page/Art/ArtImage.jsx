@@ -30,10 +30,11 @@ export default function ArtImage({ src = null, border = true, censor = false, co
                 </div>
             </div>
             { title === '' || year === 0 || medium === '' || size === '' ? <></> :
-                <div>
+                <div
+                className='col-3'>
                     <div
                     className='p-3 mt-4 text-start bg-light text-dark rounded-2'
-                    style={{ minWidth: '245px', fontSize: '11pt' }}>
+                    style={{ maxWidth: '245px', fontSize: 'min(1.85vw, 11pt)' }}>
                         Matthew DeCalzadilla (b. 1997)
                         <br />
                         <b><i>{ title }</i></b>
