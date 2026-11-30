@@ -15,16 +15,29 @@ ScrollerButtons.propTypes = {
 };
 
 export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
+    const [ scrollIndex, setScrollIndex ] = useState(0);
+    const [ atLeftEdge, setAtLeftEdge ] = useState(false);
+    const [ atRightEdge, setAtRightEdge ] = useState(false);
+
     function clamp(number, min, max) {
         return Math.min(Math.max(number, min), max);
     }
 
-    const [ scrollIndex, setScrollIndex ] = useState(0);
+    function checkIfAtScrollerEdge(scrollerElement = null) {
+        if (!scrollerElement) {
+            return;
+        }
+
+        setAtLeftEdge(scrollerElement.scrollLeft === 0.0);
+        setAtRightEdge(scrollerElement.scrollLeft === scrollerElement.scrollWidth - scrollerElement.offsetWidth);
+    }
+
     const updateScrollIndex = useCallback(() => {
+        const scrollerElement = document.getElementById(`scroller-${ scrollerID }`);
         let col = 0;
+
         for (let cumulativeWidthOfScrollerChildren = 0.0; col < numCols; ++col) {
             const targetColumn = document.getElementById(`scroller-${ scrollerID }-column-${ col }`);
-            const scrollerElement = document.getElementById(`scroller-${ scrollerID }`);
 
             if (!targetColumn || !scrollerElement) {
                 break;
@@ -37,6 +50,7 @@ export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
         }
 
         setScrollIndex(clamp(col, 0, numCols - 1));
+        checkIfAtScrollerEdge(scrollerElement);
     }, [ numCols, scrollerID ]);
 
     useEffect(() => {
@@ -48,6 +62,7 @@ export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
 
         window.addEventListener('load', updateScrollIndex);
         scrollerElement.addEventListener('scroll', updateScrollIndex);
+        checkIfAtScrollerEdge(scrollerElement);
 
         return () => {
             window.removeEventListener('load', updateScrollIndex);
@@ -102,7 +117,7 @@ export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
         <div
         className='ScrollerButtonContainer fadeInDelayed d-flex w-100 h-100 position-absolute align-items-center'>
             {
-                scrollIndex <= 0 ? <></> : <button
+                atLeftEdge ? <></> : <button
                     type='button'
                     className={ `${ scrollerButtonClasses } rounded-end-pill` }
                     style={{ backgroundImage: `linear-gradient(to left, rgba(0, 0, 0, 0), ${ gradientColor }` }}
@@ -114,7 +129,7 @@ export default function ScrollerButtons({ scrollerID = 0, numCols = 0 }) {
                     </button>
             }
             {
-                scrollIndex >= (numCols - 1) ? <></> : <button
+                atRightEdge ? <></> : <button
                     type='button'
                     className={ `${ scrollerButtonClasses } position-absolute end-0 rounded-start-pill` }
                     style={{ backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0), ${ gradientColor }` }}
