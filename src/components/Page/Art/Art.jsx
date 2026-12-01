@@ -32,6 +32,7 @@ import intercep3sketch2 from '/src/assets/art/illustration-sketch2.png';
 import intercep3sketch3 from '/src/assets/art/illustration-sketch4.png';
 import sketchbook1 from '/src/assets/art/2-2024sketches-511.png';
 import sketchbook2 from '/src/assets/art/2-2024sketches-511-2.png';
+import secondMixSketch from '/src/assets/art/second-mix-title-sketch-cropped.jpg';
 
 /* album art */
 import deibyuCoverAlt from '/src/assets/art/deibyu2.png';
@@ -80,8 +81,9 @@ export default function Art() {
     ];
 
     const sketches = [
-        createElement(ArtImage, { src: intercep3sketch1 }),
+        createElement(ArtImage, { src: secondMixSketch }),
         createElement(ArtImage, { src: intercep3sketch3, censor: true, contentWarningList: ['Violence', 'Gore'] }),
+        createElement(ArtImage, { src: intercep3sketch1 }),
         createElement(ArtImage, { src: cloudSketch }),
         createElement(ArtImage, { src: intercep3sketch2, censor: true, contentWarningList: ['Violence', 'Gore'] }),
         createElement(ArtImage, { src: sketchbook1 }),
