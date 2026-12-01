@@ -70,9 +70,14 @@ export default function Music() {
                     text: 'Bandcamp',
                 }),
                 createElement(IconButton, {
-                    href: 'https://youtu.be/6HRcChoCP2U',
+                    href: 'https://music.apple.com/us/album/headspace/6841334013',
+                    iconSrc: appleMusicIcon,
+                    text: 'Apple Music',
+                }),
+                createElement(IconButton, {
+                    href: 'https://music.youtube.com/playlist?list=OLAK5uy_nvGCLind0Wkq-QcdeA1X3FY63VWE-5QpM',
                     iconSrc: youTubeIcon,
-                    text: 'YouTube',
+                    text: 'YouTube Music',
                 }),
                 createElement(IconButton, {
                     href: 'https://drive.google.com/drive/folders/12vSd71diMGNA6ij48X8bR2MnPD15C4Bi?usp=drive_link',
