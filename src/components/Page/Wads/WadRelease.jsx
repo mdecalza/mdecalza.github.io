@@ -89,7 +89,13 @@ export default function WadRelease({
                     </blockquote>
                     <figcaption
                     className='blockquote-footer p-1'>
-                        <a href={ quoteHREF }>{ quoteCredit }</a>, &ndash; <cite title='source'>{ quoteSource }</cite>
+                        <a
+                        href={ quoteHREF }
+                        className='link-primary'>
+                            { quoteCredit }
+                        </a>, &ndash; <cite title='source'>
+                            { quoteSource }
+                        </cite>
                     </figcaption>
                 </figure>
                 { directDownloadLink === '' ? <></> : <div
