@@ -126,7 +126,7 @@ export default function Art() {
             className='container-xxl'>
                 <Header
                 title='Matthew DeCalzadilla'
-                blurb='Independent Artist' />
+                blurb='Artist' />
                 <Socials
                 socialsList={ socialsList } />
             </div>
