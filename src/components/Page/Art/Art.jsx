@@ -14,6 +14,9 @@ import theKuzc from '/src/assets/art/the-kuzc.jpg';
 import drip from '/src/assets/art/drip.jpg';
 import ship from '/src/assets/art/ship.jpg';
 
+/* drawings */
+import stefaniaDrawing from '/src/assets/art/stefania.jpg';
+
 /* illustrations */
 import atoneInter from '/src/assets/art/atone-inter.png';
 import intercepTitle from '/src/assets/art/int1-title.png';
@@ -69,6 +72,10 @@ export default function Art() {
         createElement(ArtImage, { src: drip, title: 'Acrylic Pour', year: 2021, medium: 'Acrylic on canvas', size: '9 x 12 inches' }),
         createElement(ArtImage, { src: ship, title: 'Shipwreck', year: 2021, medium: 'Oil on canvas', size: '9 x 12 inches' }),
     ];
+
+    const drawings = [
+        createElement(ArtImage, { src: stefaniaDrawing, title: 'Stefania Ferrario', year: 2026, medium: 'Graphite on bristol', size: '12 x 17 inches' }),
+    ]
 
     const illustrations = [
         createElement(ArtImage, { src: intercep3title, title: 'Interception III Title Screen', year: 2024, medium: 'Digital', size: '320 x 200 pixels' }),
@@ -135,21 +142,25 @@ export default function Art() {
             elements={ paintings }
             scrollerID={ 0 } />
             <Scroller
+            title='Drawings'
+            elements={ drawings }
+            scrollerID={ 1 } />
+            <Scroller
             title='Pixel Art'
             elements={ illustrations }
-            scrollerID={ 1 } />
+            scrollerID={ 2 } />
             <Scroller
             title='Sketches'
             elements={ sketches }
-            scrollerID={ 2 } />
+            scrollerID={ 3 } />
             <Scroller
             title='Album Art'
             elements={ albumArt }
-            scrollerID={ 3 } />
+            scrollerID={ 4 } />
             <Scroller
             title='Logos & Graphics'
             elements={ graphicDesign }
-            scrollerID={ 4 } />
+            scrollerID={ 5 } />
             <Socials
             socialsList={ socialsList } />
         </div>
