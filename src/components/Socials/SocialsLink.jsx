@@ -61,7 +61,7 @@ export default function SocialsLink({target = ''}) {
                 setIconSource(github);
                 break;
             case 'gmail':
-                setTargetURL('mailto:matt.decalzadilla@gmail.com');
+                setTargetURL('mailto:&#109;&#97;&#116;&#116;&#46;&#100;&#101;&#99;&#97;&#108;&#122;&#97;&#100;&#105;&#108;&#108;&#97;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;');
                 setIconSource(gmail);
                 break;
             case 'art-instagram':
