@@ -52,11 +52,11 @@ export default function Commissions() {
                 imageSource={ graphiteDrawingImage } />
                 <Service
                 title='Pixel Art Scene'
-                price={ 80 }
+                price={ 50 }
                 imageSource={ pixelArtSceneImage } />
                 <Service
                 title='Acrylic Painting'
-                price={ 120 }
+                price={ 80 }
                 imageSource={ paintingImage } />
             </>} />
             <Socials
