@@ -7,7 +7,9 @@ import Socials from '/src/components/Socials/Socials';
 
 import graphiteDrawingImage from '/src/assets/art/stefania.jpg';
 import openClosedSign from '/src/assets/commissions/open-sign.png';
-import paintingImage from '/src/assets/art/the-kuzc.jpg'
+import paintingImage from '/src/assets/art/the-kuzc.jpg';
+import pixelArtCharacterImage from '/src/assets/art/int3-title-character.png';
+import pixelArtSceneImage from '/src/assets/art/second-mix-titlepic2-PALLARGE.png';
 import sketchImage from '/src/assets/art/second-mix-title-sketch-cropped.jpg';
 
 export default function Commissions() {
@@ -39,12 +41,22 @@ export default function Commissions() {
                 price={ 20 }
                 imageSource={ sketchImage } />
                 <Service
+                title='Pixel Art Character'
+                price={ 50 }
+                imageSource={ pixelArtCharacterImage }
+                centerImage={ true }
+                border={ false } />
+                <Service
                 title='Graphite Drawing'
-                price={ 100 }
+                price={ 70 }
                 imageSource={ graphiteDrawingImage } />
                 <Service
+                title='Pixel Art Scene'
+                price={ 80 }
+                imageSource={ pixelArtSceneImage } />
+                <Service
                 title='Acrylic Painting'
-                price={ 200 }
+                price={ 120 }
                 imageSource={ paintingImage } />
             </>} />
             <Socials

@@ -4,9 +4,11 @@ Service.propTypes = {
     title: null,
     price: 0,
     imageSource: null,
+    centerImage: false,
+    border: true,
 }
 
-export default function Service({ title = null, price = 0, imageSource = null }) {
+export default function Service({ title = null, price = 0, imageSource = null, centerImage = false, border = true }) {
     return(
         <div
         className='d-flex'
@@ -15,8 +17,8 @@ export default function Service({ title = null, price = 0, imageSource = null })
             className='col-1'></div>
             <img
             src={ imageSource }
-            className='rounded-2 col-4 border border-2 shadow mb-4 object-fit-cover'
-            style={{ objectPosition: 'top' }} />
+            className={ `rounded-2 col-4 mb-4 object-fit-cover ${ border ? 'border border-2 shadow' : '' }` }
+            style={{ objectPosition: centerImage ? '' : 'top' }} />
             <div
             className='d-flex ps-4 col-6'>
                 <h1
