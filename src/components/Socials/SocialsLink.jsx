@@ -3,20 +3,21 @@
 import { useEffect, useState } from 'react';
 
 /* button icon filepaths */
-import appleMusic from '../../assets/socials/apple-music-icon.svg';
-import bandcamp from '../../assets/socials/bandcamp-icon.png';
-import bethesda from '../../assets/socials/bethesdanet-icon.png';
-import doomWiki from '../../assets/socials/doomwiki-icon.png';
-import doomworld from '../../assets/socials/doomworld-icon.png';
-import github from '../../assets/socials/github-mark-white.svg';
-import instagram from '../../assets/socials/inst-icon.png';
-import itchio from '/src/assets/socials/itchio-textless-white.svg';
-import linkedIn from '../../assets/socials/linkedin-icon.png';
-import patreon from '../../assets/socials/PATREON_SYMBOL_1_WHITE_RGB.svg';
-import soundCloud from '../../assets/socials/soundcloud-icon.png';
-import tikTok from '../../assets/socials/tiktok-icon.png';
-import twitter from '../../assets/socials/twitter-icon.png';
-import youTube from '../../assets/socials/yt-icon.png';
+import appleMusic from '../../assets/icons/apple-music-icon.svg';
+import bandcamp from '../../assets/icons/bandcamp-icon.png';
+import bethesda from '../../assets/icons/bethesdanet-icon.png';
+import doomWiki from '../../assets/icons/doomwiki-icon.png';
+import doomworld from '../../assets/icons/doomworld-icon.png';
+import github from '../../assets/icons/github-mark-white.svg';
+import gmail from '../../assets/icons/Gmail_icon_(2026).svg';
+import instagram from '../../assets/icons/inst-icon.png';
+import itchio from '/src/assets/icons/itchio-textless-white.svg';
+import linkedIn from '../../assets/icons/linkedin-icon.png';
+import patreon from '../../assets/icons/PATREON_SYMBOL_1_WHITE_RGB.svg';
+import soundCloud from '../../assets/icons/soundcloud-icon.png';
+import tikTok from '../../assets/icons/tiktok-icon.png';
+import twitter from '../../assets/icons/twitter-icon.png';
+import youTube from '../../assets/icons/yt-icon.png';
 
 SocialsLink.propTypes = {
     target: null,
@@ -58,6 +59,10 @@ export default function SocialsLink({target = ''}) {
             case 'github':
                 setTargetURL('https://github.com/mdecalza');
                 setIconSource(github);
+                break;
+            case 'gmail':
+                setTargetURL('mailto:matt.decalzadilla@gmail.com');
+                setIconSource(gmail);
                 break;
             case 'art-instagram':
                 setTargetURL('https://www.instagram.com/the_decalzone/');

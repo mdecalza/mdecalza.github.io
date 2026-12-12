@@ -44,6 +44,7 @@ export default function App() {
           <Route path='/' element={ <Page pageType='home' /> } />
           <Route path='/wads' element={ <Page pageType='wads' /> } />
           <Route path='/art' element={ <Page pageType='art' /> } />
+          <Route path='/commissions' element={ <Page pageType='commissions' /> } />
           <Route path='/music' element={ <Page pageType='music' /> } />
         </Routes>
       </Router>

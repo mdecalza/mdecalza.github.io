@@ -7,6 +7,7 @@ import Home from '/src/components/Page/Home/Home.jsx';
 import Wads from '/src/components/Page/Wads/Wads.jsx';
 import Art from '/src/components/Page/Art/Art.jsx';
 import Music from '/src/components/Page/Music/Music.jsx';
+import Commissions from '/src/components/Page/Commissions/Commissions.jsx';
 
 /* other components */
 import Background from '/src/components/Background/Background.jsx';
@@ -25,6 +26,9 @@ export default function Page({pageType = 'home'}) {
         switch (pageType.toLowerCase()) {
             case 'art':
                 setPageElement(createElement(Art));
+                break;
+            case 'commissions':
+                setPageElement(createElement(Commissions));
                 break;
             case 'music':
                 setPageElement(createElement(Music));
