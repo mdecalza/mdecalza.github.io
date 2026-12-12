@@ -69,8 +69,6 @@ export default function Art() {
 
     const paintings = [
         createElement(ArtImage, { src: theKuzc, title: 'Kuzco', year: 2026, medium: 'Acrylic on canvas', size: '8 x 10 inches' }),
-        createElement(ArtImage, { src: drip, title: 'Acrylic Pour', year: 2021, medium: 'Acrylic on canvas', size: '9 x 12 inches' }),
-        createElement(ArtImage, { src: ship, title: 'Shipwreck', year: 2021, medium: 'Oil on canvas', size: '9 x 12 inches' }),
     ];
 
     const drawings = [
