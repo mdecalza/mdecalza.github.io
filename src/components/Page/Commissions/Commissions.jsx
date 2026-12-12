@@ -5,8 +5,9 @@ import Plaque from '/src/components/Plaque/Plaque';
 import Service from '/src/components/Page/Commissions/Service';
 import Socials from '/src/components/Socials/Socials';
 
-import drawingUnfinishedImage from '/src/assets/art/stefania.jpg';
+import graphiteDrawingImage from '/src/assets/art/stefania.jpg';
 import openClosedSign from '/src/assets/commissions/open-sign.png';
+import paintingImage from '/src/assets/art/the-kuzc.jpg'
 import sketchImage from '/src/assets/art/second-mix-title-sketch-cropped.jpg';
 
 export default function Commissions() {
@@ -35,12 +36,16 @@ export default function Commissions() {
             contents={<>
                 <Service
                 title='Sketch'
-                price={ 15 }
+                price={ 20 }
                 imageSource={ sketchImage } />
                 <Service
-                title='Drawing (Unfinished Style)'
-                price={ 50 }
-                imageSource={ drawingUnfinishedImage } />
+                title='Graphite Drawing'
+                price={ 100 }
+                imageSource={ graphiteDrawingImage } />
+                <Service
+                title='Acrylic Painting'
+                price={ 200 }
+                imageSource={ paintingImage } />
             </>} />
             <Socials
             socialsList={[ 'gmail', 'art-instagram' ]} />

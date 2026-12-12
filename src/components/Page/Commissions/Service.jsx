@@ -9,24 +9,32 @@ Service.propTypes = {
 export default function Service({ title = null, price = 0, imageSource = null }) {
     return(
         <div
-        className='d-flex'>
+        className='d-flex'
+        style={{ maxHeight: 'max(240px, 33.333vh)' }}>
             <div
             className='col-1'></div>
             <img
             src={ imageSource }
-            className='rounded-2 col-4 border border-2 shadow mb-4' />
+            className='rounded-2 col-4 border border-2 shadow mb-4 object-fit-cover'
+            style={{ objectPosition: 'top' }} />
             <div
             className='d-flex ps-4 col-6'>
                 <h1
-                className='text-start col-6 align-self-center'
+                className='text-start col-7 align-self-center'
                 style={{ fontSize: 'clamp(1.5vh, 3em, 3.5vw)' }}>
                     { title }
                 </h1>
-                <h1
-                className='text-end flex-fill align-self-center'
-                style={{ fontSize: 'clamp(2vh, 3.5em, 4vw)' }}>
-                    ${ price }
-                </h1>
+                <div
+                className='flex-fill text-end align-self-center'>
+                    <h5
+                    style={{ fontSize: 'clamp(0.75vh, 1.25em, 2vw)' }}>
+                        Starting from
+                    </h5>
+                    <h1
+                    style={{ fontSize: 'clamp(2vh, 3.5em, 4vw)' }}>
+                        ${ price }
+                    </h1>
+                </div>
             </div>
         </div>
     );
