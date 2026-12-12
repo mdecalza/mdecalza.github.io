@@ -57,8 +57,7 @@ export default function Commissions() {
                 <Service
                 title='Acrylic Painting'
                 price={ 120 }
-                imageSource={ paintingImage }
-                centerImage={ true } />
+                imageSource={ paintingImage } />
             </>} />
             <Socials
             socialsList={[ 'gmail', 'art-instagram' ]} />
