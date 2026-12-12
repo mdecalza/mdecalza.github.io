@@ -80,12 +80,12 @@ import interceptionScreenshot2 from '/src/assets/wads/intercep/intercep-p2.png';
 import interceptionScreenshot3 from '/src/assets/wads/intercep/intercep-p3.png';
 
 /* icons */
-import bethesdaIcon from '/src/assets/socials/bethesdanet-icon.png';
-import doomWikiIcon from '/src/assets/socials/doomwiki-icon.png';
-import doomworldIcon from '/src/assets/socials/doomworld-icon.png';
-import driveIcon from '/src/assets/socials/drive-icon.png';
-import gitHubIcon from '/src/assets/socials/github-mark.svg';
-import itchioIcon from '/src/assets/socials/itchio-textless-black.svg';
+import bethesdaIcon from '/src/assets/icons/bethesdanet-icon.png';
+import doomWikiIcon from '/src/assets/icons/doomwiki-icon.png';
+import doomworldIcon from '/src/assets/icons/doomworld-icon.png';
+import driveIcon from '/src/assets/icons/drive-icon.png';
+import gitHubIcon from '/src/assets/icons/github-mark.svg';
+import itchioIcon from '/src/assets/icons/itchio-textless-black.svg';
 
 export default function Wads() {
     const socialsList = [
@@ -616,10 +616,10 @@ export default function Wads() {
                 socialsList={ socialsList } />
                 <Plaque
                 contents={<>
-                    <p
-                    className='fs-4'>
-                        <b>What Is a WAD Anyway?</b>
-                    </p>
+                    <h1
+                    className='fs-1'>
+                        What Is a WAD Anyway?
+                    </h1>
                     <p
                     className='pb-4'>
                         <br />

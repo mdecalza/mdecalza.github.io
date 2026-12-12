@@ -34,11 +34,11 @@ import meteorShowerCover from '/src/assets/music/meteorshower.png';
 import laminarFlowCover from '/src/assets/art/laminar-flow.png';
 
 /* link icons */
-import appleMusicIcon from '/src/assets/socials/apple-music-icon.svg';
-import youTubeIcon from '/src/assets/socials/yt-icon.png';
-import bandcampIcon from '/src/assets/socials/bandcamp-icon.png';
-import soundCloudIcon from '/src/assets/socials/soundcloud-icon.png';
-import driveIcon from '/src/assets/socials/drive-icon.png';
+import appleMusicIcon from '/src/assets/icons/apple-music-icon.svg';
+import youTubeIcon from '/src/assets/icons/yt-icon.png';
+import bandcampIcon from '/src/assets/icons/bandcamp-icon.png';
+import soundCloudIcon from '/src/assets/icons/soundcloud-icon.png';
+import driveIcon from '/src/assets/icons/drive-icon.png';
 import pictureIcon from '/src/assets/icons/picture-icon.svg';
 
 /* graphics */
