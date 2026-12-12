@@ -42,13 +42,13 @@ export default function Commissions() {
                 imageSource={ sketchImage } />
                 <Service
                 title='Pixel Art Character'
-                price={ 50 }
+                price={ 35 }
                 imageSource={ pixelArtCharacterImage }
                 centerImage={ true }
                 border={ false } />
                 <Service
                 title='Graphite Drawing'
-                price={ 70 }
+                price={ 50 }
                 imageSource={ graphiteDrawingImage } />
                 <Service
                 title='Pixel Art Scene'
