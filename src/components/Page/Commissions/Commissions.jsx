@@ -13,14 +13,17 @@ import pixelArtSceneImage from '/src/assets/art/second-mix-titlepic2-PALLARGE.pn
 import sketchImage from '/src/assets/art/second-mix-title-sketch-cropped.jpg';
 
 export default function Commissions() {
+    const socialsList = [
+        'gmail',
+        'tiktok',
+        'art-instagram',
+    ];
+
     return(
         <div
         className='container-sm fadeIn'>
             <Socials
-            socialsList={[
-                'gmail',
-                'art-instagram',
-            ]} />
+            socialsList={ socialsList } />
             <div
             style={{ height: '0px' }}>
                 <img
@@ -47,20 +50,20 @@ export default function Commissions() {
                 centerImage={ true }
                 border={ false } />
                 <Service
-                title='Graphite Drawing'
-                price={ 50 }
-                imageSource={ graphiteDrawingImage } />
-                <Service
                 title='Pixel Art Scene'
                 price={ 50 }
                 imageSource={ pixelArtSceneImage } />
+                <Service
+                title='Graphite Drawing'
+                price={ 50 }
+                imageSource={ graphiteDrawingImage } />
                 <Service
                 title='Acrylic Painting'
                 price={ 80 }
                 imageSource={ paintingImage } />
             </>} />
             <Socials
-            socialsList={[ 'gmail', 'art-instagram' ]} />
+            socialsList={ socialsList } />
         </div>
     );
 }

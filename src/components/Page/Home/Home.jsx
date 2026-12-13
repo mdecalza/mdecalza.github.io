@@ -6,6 +6,7 @@ import Thumbnail from '../../Thumbnail/Thumbnail';
 
 /* assets */
 import artThumbnail from '/src/assets/art/second-mix-titlepic2-PALLARGE.png';
+import commsThumbnail from '/src/assets/art/atone-inter.png';
 import mateoLogo from '/src/assets/home/mateowhite.png';
 import musicThumbnail from '/src/assets/art/olegio.png';
 import wadsThumbnail from '/src/assets/wads/crud/crud-p3.png';
@@ -47,6 +48,12 @@ export default function Home() {
                             to={{ pathname: 'wads' }}
                             imgSrc={ wadsThumbnail }
                             text='Doom WADs'
+                            width='90%'
+                            height='128px' />
+                            <Thumbnail
+                            to={{ pathname: 'commissions' }}
+                            imgSrc={ commsThumbnail }
+                            text='Commissions'
                             width='90%'
                             height='128px' />
                         </div>
