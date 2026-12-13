@@ -37,6 +37,10 @@ export default function NavbarButtonContainer({widescreen = false}) {
             buttonText='Doom WADs'
             pageURLname='wads'
             widescreen={widescreen}/>
+            <NavbarButton
+            buttonText='Commissions'
+            pageURLname='commissions'
+            widescreen={widescreen}/>
         </div>
     );
 }
