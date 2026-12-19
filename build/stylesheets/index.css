@@ -12013,6 +12013,7 @@ textarea.form-control-lg {
   z-index: 0;
   image-rendering: pixelated;
   filter: blur(1.25px);
+  opacity: 40%;
 }
 
 /* Matthew DeCalzadilla 2024—2025 */

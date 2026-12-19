@@ -11,8 +11,6 @@ import Socials from '/src/components/Socials/Socials';
 /* assets */
 /* paintings */
 import theKuzc from '/src/assets/art/the-kuzc.jpg';
-import drip from '/src/assets/art/drip.jpg';
-import ship from '/src/assets/art/ship.jpg';
 
 /* drawings */
 import stefaniaDrawing from '/src/assets/art/stefania.jpg';
