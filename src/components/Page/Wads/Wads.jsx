@@ -108,9 +108,10 @@ export default function Wads() {
                 interception3screenshot3,
                 interception3screenshot4,
             ],
+            directDownloadLink: '/intercep3-0.1.5.zip',
             links: [
                 createElement(IconButton, {
-                    href: 'https://www.doomworld.com/forum/topic/145230',
+                    href: 'https://www.doomworld.com/forum/topic/161313',
                     iconSrc: doomworldIcon,
                     text: 'Doomworld Forums',
                 }),
@@ -120,9 +121,9 @@ export default function Wads() {
                     text: 'GitHub',
                 }),
                 createElement(IconButton, {
-                    href: 'https://docs.google.com/spreadsheets/d/11I1mndtPRw_U6WoeiAjvnm2oDjQN13jE6v9twtgVzBo/edit?usp=sharing',
+                    href: 'https://docs.google.com/spreadsheets/d/1b7N6qm9oB1azJ9ch4BasvwxOyaQi_Z1toOz9jBJ5o-k/edit?usp=sharing',
                     iconSrc: driveIcon,
-                    text: 'Progress Tracker',
+                    text: 'Progress Planner',
                 }),
             ],
         }),
@@ -623,15 +624,15 @@ export default function Wads() {
                     <p
                     className='pb-4'>
                         <br />
-                        A <a href='https://doomwiki.org/wiki/WAD'>.wad</a> file contains all of the data for the game <a href='https://doomwiki.org/wiki/Doom'><i>DOOM</i> (1993)</a> by <a href='https://doomwiki.org/wiki/Id_Software'>id Software</a>. One can enjoy new levels, graphics, music, and more for <i>DOOM</i> by loading an extra WAD file on top of the game. <a href='https://doomwiki.org/wiki/Origwad'>Since 1994</a>, players and creators alike have been enjoying a seemingly bottomless buffet of these WAD files.<br />
+                        A <a href='https://doomwiki.org/wiki/WAD'>.wad</a> file contains all of the data for the game <a href='https://doomwiki.org/wiki/Doom'><i>DOOM</i> (1993)</a> by <a href='https://doomwiki.org/wiki/Id_Software'>id Software</a>. One can enjoy new levels, graphics, music, and more for <i>DOOM</i> by loading an extra wad file on top of the game. <a href='https://doomwiki.org/wiki/Origwad'>Since 1994</a>, players and creators alike have been enjoying a seemingly bottomless buffet of these wad files.<br />
                         <br />
-                        Since 2011, <a href='https://doomwiki.org/wiki/Matthew_DeCalzadilla_(Moustachio)'>I&apos;ve designed many WADs</a> (either all on my own or with the help of others). Here are my most notable <i>DOOM</i> creations, including collaborative projects that I had a leading role in creating. I&apos;ve also listed wads by others for which I&apos;ve designed levels.
+                        Since 2011, <a href='https://doomwiki.org/wiki/Matthew_DeCalzadilla_(Moustachio)'>I&apos;ve designed many wads</a> (either all on my own or with the help of others). Here are my most notable <i>DOOM</i> creations, including collaborative projects that I had a leading role in creating. I&apos;ve also listed wads by others for which I&apos;ve designed levels.
                     </p>
                 </>}></Plaque>
             </div>
             <Scroller
             elements={ inProgressWads }
-            title="Coming Soon"
+            title="Latest Release"
             scrollerID={ 0 } />
             <Scroller
             elements={ communityProjects }
@@ -642,7 +643,7 @@ export default function Wads() {
             title="Solo Works"
             scrollerID={ 2 } />
             <UnorderedList
-            title='More WADs I&apos;ve Contributed To:'
+            title='More wads I&apos;ve Contributed To:'
             items={ moreWadsList } />
             <Socials
             socialsList={ socialsList } />
