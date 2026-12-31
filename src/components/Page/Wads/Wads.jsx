@@ -108,7 +108,7 @@ export default function Wads() {
                 interception3screenshot3,
                 interception3screenshot4,
             ],
-            directDownloadLink: '/intercep3-0.1.5.zip',
+            directDownloadLink: '/intercep3-0.1.6.zip',
             links: [
                 createElement(IconButton, {
                     href: 'https://www.doomworld.com/forum/topic/161313',
