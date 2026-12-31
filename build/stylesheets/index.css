@@ -11933,7 +11933,7 @@ textarea.form-control-lg {
 }
 
 /* Matthew DeCalzadilla 2024—2025 */
-#CensorBlur {
+.CensorBlur {
   backdrop-filter: blur(20px);
   background-color: rgba(0, 0, 0, 0.75);
   content: "";
@@ -12008,12 +12008,20 @@ textarea.form-control-lg {
 
 /* Matthew DeCalzadilla 2026 */
 .thumbnailImage {
+  mask-image: linear-gradient(black 20%, rgba(0, 0, 0, 0.75) 95%);
   object-fit: cover;
   width: 100%;
   z-index: 0;
   image-rendering: pixelated;
-  filter: blur(1.25px);
-  opacity: 60%;
+  filter: blur(2px);
+  opacity: 75%;
+  transition: 0.25s;
+  transition-timing-function: ease;
+}
+
+.thumbnailImage:hover {
+  opacity: 95%;
+  mask-image: linear-gradient(black, black);
 }
 
 /* Matthew DeCalzadilla 2024—2025 */
@@ -12114,7 +12122,7 @@ textarea.form-control-lg {
 
 /* Matthew DeCalzadilla 2024—2025 */
 .growOnHover {
-  transition: scale 0.25s;
+  transition: 0.25s;
   transition-timing-function: ease;
 }
 
