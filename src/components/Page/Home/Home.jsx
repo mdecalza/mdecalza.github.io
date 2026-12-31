@@ -61,10 +61,7 @@ export default function Home() {
                 </div>
             </div>
             <Socials
-            socialsList={[
-                'linkedin',
-                'github',
-            ]} />
+            socialsList={[ 'github-site' ]} />
         </div>
     );
 }
