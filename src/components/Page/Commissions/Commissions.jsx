@@ -14,8 +14,8 @@ import sketchImage from '/src/assets/art/second-mix-title-sketch-cropped.jpg';
 
 export default function Commissions() {
     const socialsList = [
+        'paypal',
         'gmail',
-        'tiktok',
         'art-instagram',
     ];
 
