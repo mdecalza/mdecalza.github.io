@@ -3,21 +3,22 @@
 import { useEffect, useState } from 'react';
 
 /* button icon filepaths */
-import appleMusic from '../../assets/icons/apple-music-icon.svg';
-import bandcamp from '../../assets/icons/bandcamp-icon.png';
-import bethesda from '../../assets/icons/bethesdanet-icon.png';
-import doomWiki from '../../assets/icons/doomwiki-icon.png';
-import doomworld from '../../assets/icons/doomworld-icon.png';
-import github from '../../assets/icons/github-mark-white.svg';
-import gmail from '../../assets/icons/Gmail_icon_(2026).svg';
-import instagram from '../../assets/icons/inst-icon.png';
+import appleMusic from '/src/assets/icons/apple-music-icon.svg';
+import bandcamp from '/src/assets/icons/bandcamp-icon.png';
+import bethesda from '/src/assets/icons/bethesdanet-icon.png';
+import doomWiki from '/src/assets/icons/doomwiki-icon.png';
+import doomworld from '/src/assets/icons/doomworld-icon.png';
+import github from '/src/assets/icons/github-mark-white.svg';
+import gmail from '/src/assets/icons/Gmail_icon_(2026).svg';
+import instagram from '/src/assets/icons/inst-icon.png';
 import itchio from '/src/assets/icons/itchio-textless-white.svg';
-import linkedIn from '../../assets/icons/linkedin-icon.png';
-import patreon from '../../assets/icons/PATREON_SYMBOL_1_WHITE_RGB.svg';
-import soundCloud from '../../assets/icons/soundcloud-icon.png';
-import tikTok from '../../assets/icons/tiktok-icon.png';
-import twitter from '../../assets/icons/twitter-icon.png';
-import youTube from '../../assets/icons/yt-icon.png';
+import linkedIn from '/src/assets/icons/linkedin-icon.png';
+import patreon from '/src/assets/icons/PATREON_SYMBOL_1_WHITE_RGB.svg';
+import paypal from '/src/assets/icons/PayPal-Monogram-FullColor-RGB.png';
+import soundCloud from '/src/assets/icons/soundcloud-icon.png';
+import tikTok from '/src/assets/icons/tiktok-icon.png';
+import twitter from '/src/assets/icons/twitter-icon.png';
+import youTube from '/src/assets/icons/yt-icon.png';
 
 SocialsLink.propTypes = {
     target: null,
@@ -60,6 +61,10 @@ export default function SocialsLink({target = ''}) {
                 setTargetURL('https://github.com/mdecalza');
                 setIconSource(github);
                 break;
+            case 'github-site':
+                setTargetURL('https://github.com/mdecalza/mdecalza.github.io');
+                setIconSource(github);
+                break;
             case 'gmail':
                 setTargetURL('mailto:matt.decalzadilla@gmail.com');
                 setIconSource(gmail);
@@ -87,6 +92,10 @@ export default function SocialsLink({target = ''}) {
             case 'patreon-music':
                 setTargetURL('https://patreon.com/Sontomorio?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink');
                 setIconSource(patreon);
+                break;
+            case 'paypal':
+                setTargetURL('https://paypal.me/DeCalzadilla');
+                setIconSource(paypal);
                 break;
             case 'soundcloud':
                 setTargetURL('https://soundcloud.com/sontomorio?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing');
