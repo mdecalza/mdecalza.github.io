@@ -46,20 +46,24 @@ export default function Commissions() {
                 <Service
                 title='Pixel Art Character'
                 price={ 35 }
+                discountMultiplier={ 0.75 }
                 imageSource={ pixelArtCharacterImage }
                 centerImage={ true }
                 border={ false } />
                 <Service
                 title='Pixel Art Scene'
                 price={ 50 }
+                discountMultiplier={ 0.75 }
                 imageSource={ pixelArtSceneImage } />
                 <Service
                 title='Graphite Drawing'
                 price={ 50 }
+                discountMultiplier={ 0.75 }
                 imageSource={ graphiteDrawingImage } />
                 <Service
                 title='Acrylic Painting'
                 price={ 80 }
+                discountMultiplier={ 0.75 }
                 imageSource={ paintingImage } />
             </>} />
             <Socials
